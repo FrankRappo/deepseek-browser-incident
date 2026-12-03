@@ -1,0 +1,6 @@
+*.log
+*.tar
+*.db
+.env
+*token*
+*cookie*
