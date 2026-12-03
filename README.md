@@ -19,6 +19,7 @@
 | [WAVES.md](WAVES.md) | Итоги волн 2–8 (реверс PAC) |
 | [INCIDENT.md](INCIDENT.md) | **Разбор блокировки аккаунта DeepSeek** |
 | [LESSONS.md](LESSONS.md) | Что нельзя делать с browser-сессиями |
+| [SAFE-OPERATING.md](SAFE-OPERATING.md) | **Режим работы после бана** |
 
 ## Короткий итог PAC-реверса
 
