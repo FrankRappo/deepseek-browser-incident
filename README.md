@@ -20,6 +20,7 @@
 | [INCIDENT.md](INCIDENT.md) | **Разбор блокировки аккаунта DeepSeek** |
 | [LESSONS.md](LESSONS.md) | Что нельзя делать с browser-сессиями |
 | [SAFE-OPERATING.md](SAFE-OPERATING.md) | **Режим работы после бана** |
+| [ERROR-ANALYSIS.md](ERROR-ANALYSIS.md) | **Разбор ошибок + варианты решений** |
 
 ## Короткий итог PAC-реверса
 
